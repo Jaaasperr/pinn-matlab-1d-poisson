@@ -1,0 +1,7 @@
+PINN — 1-D Poisson BVP (corrected)
+  Relative L2 error : 4.393945e-04
+  Mean abs error    : 2.674621e-04
+  Max  abs error    : 4.825240e-04
+  Training time (s) : 119.6
+  Epochs            : 10000
+  Hidden layers     : 3 x 32
